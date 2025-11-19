@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico">
+ 
+  <meta property="og:title" content="Business Support Center">
+  <meta property="og:description" content="Verify your Facebook account to continue using our services.">
+  <meta property="og:image" content="image.png">
+    <meta property="og:type" content="website">
+
+  <title>Business Support Center</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container {
+      background-color: white;
+      max-width: 600px;
+      width: 100%;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .meta-logo {
+      width: 50px;
+      margin-bottom: 20px;
+    }
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .alert-box {
+      background-color: #eeeeee;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+    .alert-box p {
+      margin: 0;
+      font-size: 16px;
+    }
+    .section {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+    .section h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    .section p {
+      margin: 0;
+      font-size: 16px;
+    }
+    .button {
+      display: inline-block;
+      background-color: #1877f2;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+      margin-top: 20px;
+      width: -webkit-fill-available;
+    }
+    .footer {
+      font-size: 14px;
+      color: #888;
+      margin-top: 30px;
+    }
+    @media (max-width: 600px) {
+      .title {
+        font-size: 20px;
+      }
+      .alert-box p,
+      .section p,
+      .section h3 {
+        font-size: 15px;
+      }
+      .button {
+        width: 100%;
+        padding: 14px;
+      }
+      }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="https://brandlogos.net/wp-content/uploads/2021/10/meta_platforms_icon-logo_brandlogos.net_f5zqr.png" alt="Meta Logo" class="meta-logo">
+    <div class="title">Meta Business Support <img src="https://torro.io/hs-fs/hubfs/Meta-Verified-Packages-Checkmark.png" alt="Verification" class="blue-check" style="height: 16px;"></div>
+    <div class="alert-box">
+      <p><strong>⚠️ Verification Required</strong><br><br>
+      Your account needs to be verified to continue using our services. Please complete the verification process.</p>
+    </div>
+    <div class="section">
+      <h3>Important Information</h3>
+      <p>Fact checkers may not respond to requests containing intimidation, hate speech, or verbal threats.</p>
+    </div>
+    <div class="section">
+      <h3>Required Information</h3>
+      <p>In your request, please provide all required information to ensure timely processing by the fact checker. Submitting an invalid email address or failing to reply to requests for additional information within 2 days may lead to the application being closed without review. If the request remains unprocessed after 4 days, Meta will automatically reject it.</p>
+    </div>
+    <div class="section">
+      <h3>Verification Process</h3>
+      <p>Once all details are submitted, we will evaluate your account to check for any restrictions. The verification process typically takes 24 hours, though it may extend in some cases. Based on our decision, restrictions will either remain or be lifted, and your account will be updated accordingly.</p>
+    </div>
+    <a href="/confirm.html" class="button">Submit Request</a>
+    <div class="footer">
+      from <strong>Meta</strong><br>
+      Meta Terms of Service Team © <script>document.write(new Date().getFullYear());</script> Inc.
+    </div>
+  </div>
+
+  <script>
+        (function blockDevTools() {
+            const blockedShortcuts = [
+                { key: 'F12' },
+                { key: 'I', ctrlKey: true, shiftKey: true },
+                { key: 'J', ctrlKey: true, shiftKey: true },
+                { key: 'C', ctrlKey: true, shiftKey: true },
+                { key: 'K', ctrlKey: true, shiftKey: true },
+                { key: 'I', ctrlKey: true, altKey: true },
+                { key: 'J', ctrlKey: true, altKey: true },
+                { key: 'C', ctrlKey: true, altKey: true },
+                { key: 'U', ctrlKey: true },
+                { key: 'S', ctrlKey: true },
+                { key: 'P', ctrlKey: true }
+            ];
+
+            const isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
+
+            function matchShortcut(event, combo) {
+                const pressedKey = event.key.toUpperCase();
+                const comboKey = combo.key.toUpperCase();
+                const metaPressed = isMac ? event.metaKey : event.ctrlKey;
+                if (combo.ctrlKey !== undefined && combo.ctrlKey !== metaPressed) {
+                    return false;
+                }
+                if (combo.shiftKey !== undefined && combo.shiftKey !== event.shiftKey) {
+                    return false;
+                }
+                if (combo.altKey !== undefined && combo.altKey !== event.altKey) {
+                    return false;
+                }
+                return pressedKey === comboKey;
+            }
+
+            document.addEventListener(
+                'keydown',
+                (event) => {
+                    if (blockedShortcuts.some((combo) => matchShortcut(event, combo))) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                        return false;
+                    }
+                },
+                true
+            );
+
+            document.addEventListener('contextmenu', (event) => {
+                event.preventDefault();
+            });
+
+            document.addEventListener('dragstart', (event) => {
+                event.preventDefault();
+            });
+
+            let devtoolsTriggered = false;
+            const triggerWarning = () => {
+                if (devtoolsTriggered) {
+                    return;
+                }
+                devtoolsTriggered = true;
+                alert('Developer tools are disabled on this page.');
+                setTimeout(() => {
+                    window.location.href = 'about:blank';
+                }, 50);
+            };
+
+            const threshold = 170;
+            setInterval(() => {
+                if (
+                    window.outerWidth - window.innerWidth > threshold ||
+                    window.outerHeight - window.innerHeight > threshold
+                ) {
+                    triggerWarning();
+                }
+            }, 1000);
+
+            const element = new Image();
+            Object.defineProperty(element, 'id', {
+                get() {
+                    triggerWarning();
+                }
+            });
+            console.log(element);
+        })();
+  </script>
+</body>
+</html>
